@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "offlineprogression",
+	"version": "${version}",
+	"name": "Offline Progression (PoC)",
+	"description": "Replay-based offline progression prototype: furnace catch-up driven by the real vanilla block entity ticker.",
+	"authors": [
+		"idle-mod"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.idlemod.offlineprogression.OfflineProgression"
+		]
+	},
+	"mixins": [
+		"offlineprogression.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.14.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

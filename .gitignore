@@ -1,0 +1,33 @@
+# Gradle / Loom
+.gradle/
+build/
+out/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Run directories (worlds, logs, downloaded mods, server files)
+run/
+run-difftest/
+
+# Logs and local build output
+*.log
+latest.log
+runserver.err
+build-clean.log
+build-fix.log
+
+# Root-level files from an unrelated extracted Create mod JAR
+/META-INF/
+/create.mixins.json
+/fabric.mod.json
+
+# Local session notes/transcripts
+2026-12-19-002239-continue.txt
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
